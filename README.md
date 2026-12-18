@@ -8,7 +8,7 @@
 
 <img src="assets/h-profile.svg" width="900" alt="Profile. Codename: Roviery.">
 
-I'm a **Software Engineer at Henan Asset**. I write backend services in **Go** and **Rust**, and build product surfaces with **NestJS** and **Next.js**, on top of **PostgreSQL** and **MongoDB**.
+I'm a **Software Engineer at Henan Asset**. Day to day I build backend services with **NestJS** and **Go**, on top of **PostgreSQL** and **MongoDB**.
 
 Lately I'm pushing on **agentic coding**: pairing **Claude Code** and **OpenCode** with my own judgment, so the repetitive work gets automated and I keep the design decisions.
 
