@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img" aria-label="PROFILE — CODENAME: ROVIERY"><title>PROFILE — CODENAME: ROVIERY</title>
+<defs><pattern id="d1" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="5" cy="5" r="1.6" fill="#E60023" opacity=".35"/></pattern><clipPath id="c1"><rect width="900" height="96"/></clipPath></defs>
+<g clip-path="url(#c1)"><rect width="900" height="96" fill="#111111"/><rect width="900" height="96" fill="url(#d1)"/>
+<polygon points="0,14 640,14 610,82 0,82" fill="#E60023"/>
+<polygon points="640,14 668,14 638,82 610,82" fill="#F5F5F5"/>
+<polygon points="690,14 704,14 674,82 660,82" fill="#E60023"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></polygon>
+<g transform="skewX(-10)"><text x="38" y="66" font-family="Impact,'Arial Black','Haettenschweiler','Helvetica Neue',Arial,sans-serif" font-size="52" fill="#111111" letter-spacing="3">PROFILE</text><text x="34" y="62" font-family="Impact,'Arial Black','Haettenschweiler','Helvetica Neue',Arial,sans-serif" font-size="52" fill="#F5F5F5" letter-spacing="3">PROFILE</text></g>
+<text x="888" y="42" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="13" fill="#777777" letter-spacing="3">FILE 01</text>
+<text x="888" y="66" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="13" fill="#F5F5F5" letter-spacing="3">CODENAME: ROVIERY</text>
+<polygon points="850.0,67.0 852.2,72.9 858.6,73.2 853.6,77.2 855.3,83.3 850.0,79.8 844.7,83.3 846.4,77.2 841.4,73.2 847.8,72.9" fill="#E60023"/></g></svg>

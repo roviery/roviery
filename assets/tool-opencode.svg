@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="170" viewBox="0 0 430 170" role="img" aria-label="OPENCODE — AGENTIC CODING"><title>OPENCODE — AGENTIC CODING</title>
+<defs><pattern id="t2" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="5" cy="5" r="1.6" fill="#E60023" opacity=".35"/></pattern><clipPath id="k2"><rect width="430" height="170"/></clipPath></defs>
+<g clip-path="url(#k2)"><rect width="430" height="170" fill="#111111"/><rect width="430" height="170" fill="url(#t2)"/>
+<polygon points="0,0 150,0 110,170 0,170" fill="#E60023"/><polygon points="150,0 164,0 124,170 110,170" fill="#F5F5F5"/>
+<rect x="0" y="0" width="430" height="170" fill="none" stroke="#E60023" stroke-width="3"/>
+<g transform="translate(26,48) scale(3.4)" fill="#F5F5F5"><path d="M22 24H2V0h20zM17 4.8H7v14.4h10z"/></g>
+<g transform="skewX(-8)"><text x="190" y="72" font-family="Impact,'Arial Black','Haettenschweiler','Helvetica Neue',Arial,sans-serif" font-size="38" fill="#E60023" letter-spacing="2">OPENCODE</text><text x="187" y="69" font-family="Impact,'Arial Black','Haettenschweiler','Helvetica Neue',Arial,sans-serif" font-size="38" fill="#F5F5F5" letter-spacing="2">OPENCODE</text></g>
+<text x="184" y="100" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#E60023" letter-spacing="3">AGENTIC CODING</text>
+<text x="184" y="126" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#777777">Open-source terminal agent,</text><text x="184" y="144" font-family="'SF Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#777777">model-agnostic by design.</text>
+<circle cx="404" cy="24" r="5" fill="#E60023"><animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></circle></g></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="Animated red and white slash divider"><title>Animated red and white slash divider</title><rect width="900" height="24" fill="#111111"/>
+<polygon points="0,10 900,10 900,14 0,14" fill="#777777" opacity=".35"/>
+<g><polygon points="-120,2 -20,2 -40,22 -140,22" fill="#E60023"><animateTransform attributeName="transform" type="translate" from="0 0" to="1060 0" dur="5s" repeatCount="indefinite"/></polygon>
+<polygon points="-10,2 6,2 -14,22 -30,22" fill="#F5F5F5"><animateTransform attributeName="transform" type="translate" from="0 0" to="1060 0" dur="5s" repeatCount="indefinite"/></polygon></g></svg>
